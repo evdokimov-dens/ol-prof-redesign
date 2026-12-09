@@ -35,4 +35,6 @@ npx serve .
 
 ## Deploy
 
-Not deployed yet. Options (GitHub Pages / Vercel) will be agreed before publishing.
+- **Live preview URL:** https://evdokimov-dens.github.io/ol-prof-redesign/
+- **Hosting:** GitHub Pages (`main` branch, root `/`)
+- **Updates:** automatic on `git push origin main`.
