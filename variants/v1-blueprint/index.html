@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ОЛ-Проф — Системный интегратор | Проектирование и монтаж слаботочных систем</title>
+  <meta name="description" content="ООО «ОЛ-Проф» — системный интегратор в Екатеринбурге и Свердловской области. ВОЛС, СКС, видеонаблюдение, СКУД и сервисное обслуживание под ключ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- Top drafting ruler & coordinate strip -->
+  <div class="ruler-strip" aria-hidden="true">
+    <span class="ruler-strip__item">ЛИСТ 01 / 01</span>
+    <span class="ruler-strip__ticks"></span>
+    <span class="ruler-strip__item">ЕСКД // ОЛП-2026</span>
+    <span class="ruler-strip__ticks"></span>
+    <span class="ruler-strip__item">ЕКАТЕРИНБУРГ · 56°50′ N 60°36′ E</span>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <a href="#top" class="brand" aria-label="ОЛ-Проф — на главную">
+        <span class="brand__mark" aria-hidden="true">⌖</span>
+        <span class="brand__text">
+          <span class="brand__name">ОЛ-ПРОФ</span>
+          <span class="brand__desc">СИСТЕМНЫЙ ИНТЕГРАТОР</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul class="main-nav__list">
+          <li><a href="#services" class="main-nav__link"><span class="nav-idx">01</span> Услуги</a></li>
+          <li><a href="#projects" class="main-nav__link"><span class="nav-idx">02</span> Проекты</a></li>
+          <li><a href="#about" class="main-nav__link"><span class="nav-idx">03</span> О компании</a></li>
+          <li><a href="#partners" class="main-nav__link"><span class="nav-idx">04</span> Партнёры</a></li>
+          <li><a href="#contacts" class="main-nav__link"><span class="nav-idx">05</span> Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- TODO: client data -->
+        <a href="tel:+73430000000" class="header-phone">+7 (343) 000-00-00</a>
+        <a href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" class="btn btn--primary btn--sm">Обсудить проект</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню навигации">
+          <span class="menu-toggle__label">МЕНЮ</span>
+          <span class="menu-toggle__icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Мобильная навигация">
+        <ul class="mobile-drawer__list">
+          <li><a href="#services" class="mobile-drawer__link"><span>01</span> Услуги</a></li>
+          <li><a href="#projects" class="mobile-drawer__link"><span>02</span> Проекты</a></li>
+          <li><a href="#about" class="mobile-drawer__link"><span>03</span> О компании</a></li>
+          <li><a href="#partners" class="mobile-drawer__link"><span>04</span> Партнёры</a></li>
+          <li><a href="#contacts" class="mobile-drawer__link"><span>05</span> Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <!-- TODO: client data -->
+        <a href="tel:+73430000000" class="mobile-drawer__contact">+7 (343) 000-00-00</a>
+        <a href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" class="btn btn--primary">Обсудить проект</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid">
+        <!-- Left column: Headline, copy, CTAs -->
+        <div class="hero__content">
+          <div class="datum-tag">
+            <span class="datum-tag__dot" aria-hidden="true"></span>
+            <span>ЧЕРТЁЖ СИСТЕМ // СВЕРДЛОВСКАЯ ОБЛАСТЬ</span>
+          </div>
+
+          <h1 class="hero__title" id="hero-title">
+            Слаботочные и&nbsp;инженерные системы под&nbsp;ключ
+          </h1>
+
+          <p class="hero__lead">
+            Проектируем и&nbsp;строим волоконно-оптические линии связи, структурированные кабельные сети, системы видеонаблюдения, контроля доступа и&nbsp;ограждения территорий для&nbsp;операторов связи, предприятий и&nbsp;коммерческих объектов.
+          </p>
+
+          <div class="hero__actions">
+            <a href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" class="btn btn--primary">
+              <span>Обсудить проект</span>
+              <span class="btn__arrow" aria-hidden="true">↗</span>
+            </a>
+            <!-- TODO: client data -->
+            <a href="tel:+73430000000" class="btn btn--outline">
+              <span>+7 (343) 000-00-00</span>
+            </a>
+          </div>
+
+          <dl class="hero__specs">
+            <div class="hero__spec-item">
+              <dt>ГЕОГРАФИЯ</dt>
+              <dd>Екатеринбург, область и&nbsp;центральная Россия</dd>
+            </div>
+            <div class="hero__spec-item">
+              <dt>ФОРМАТ РАБОТЫ</dt>
+              <dd>От&nbsp;обследования объекта до&nbsp;сервиса</dd>
+            </div>
+            <div class="hero__spec-item">
+              <dt>E-MAIL</dt>
+              <dd><a href="mailto:ol-prof@mail.ru">ol-prof@mail.ru</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Right column: Inline SVG Engineering Schematic + GOST Title Block -->
+        <div class="hero__drawing">
+          <div class="schematic-frame">
+            <div class="schematic-frame__header">
+              <span>СХЕМА А-01 // ТОПОЛОГИЯ СЛАБОТОЧНОГО УЗЛА</span>
+              <span>МАСШТАБ 1:100</span>
+            </div>
+
+            <svg class="topology-svg" viewBox="0 0 760 440" role="img" aria-label="Техническая схема топологии сети: от узла связи по волоконно-оптической линии к системам СКС, видеонаблюдения и СКУД">
+              <defs>
+                <pattern id="bp-grid-sm" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#131B26" stroke-opacity="0.08" stroke-width="0.6"/>
+                </pattern>
+                <pattern id="bp-grid-lg" width="100" height="100" patternUnits="userSpaceOnUse">
+                  <rect width="100" height="100" fill="url(#bp-grid-sm)"/>
+                  <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#131B26" stroke-opacity="0.16" stroke-width="0.9"/>
+                </pattern>
+                <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#131B26"/>
+                </marker>
+                <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D9421C"/>
+                </marker>
+              </defs>
+
+              <!-- Drafting grid background -->
+              <rect x="0" y="0" width="760" height="440" fill="url(#bp-grid-lg)"/>
+
+              <!-- Dimension lines top -->
+              <line x1="60" y1="36" x2="700" y2="36" stroke="#131B26" stroke-opacity="0.45" stroke-width="0.8" marker-start="url(#arrow-ink)" marker-end="url(#arrow-ink)"/>
+              <line x1="60" y1="24" x2="60" y2="48" stroke="#131B26" stroke-opacity="0.45" stroke-width="0.8"/>
+              <line x1="700" y1="24" x2="700" y2="48" stroke="#131B26" stroke-opacity="0.45" stroke-width="0.8"/>
+              <rect x="295" y="25" width="170" height="20" fill="#F2F0EA"/>
+              <text x="380" y="39" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#131B26">МАГИСТРАЛЬ // L = 12 400 М</text>
+
+              <!-- Node 1: OLT / Серверная -->
+              <g transform="translate(56, 150)">
+                <rect x="0" y="0" width="144" height="126" fill="#F2F0EA" stroke="#131B26" stroke-width="1.5"/>
+                <line x1="0" y1="26" x2="144" y2="26" stroke="#131B26" stroke-width="1"/>
+                <text x="10" y="17" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">УЗЕЛ-01 // ЦОД</text>
+                <!-- Rack schematic lines -->
+                <rect x="14" y="40" width="116" height="18" fill="none" stroke="#131B26" stroke-width="1"/>
+                <circle cx="24" cy="49" r="2.5" fill="#D9421C"/>
+                <text x="34" y="52" font-family="IBM Plex Mono, monospace" font-size="9" fill="#131B26">OLT / МАРШРУТИЗАТОР</text>
+                <rect x="14" y="66" width="116" height="18" fill="none" stroke="#131B26" stroke-width="1"/>
+                <text x="22" y="78" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">КРОСС ОПТИЧЕСКИЙ</text>
+                <rect x="14" y="92" width="116" height="18" fill="none" stroke="#131B26" stroke-width="1" stroke-dasharray="3 2"/>
+                <text x="22" y="104" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">ИБП / РЕЗЕРВ 48В</text>
+              </g>
+
+              <!-- Fiber Trunk Line (Accent Red-Orange) -->
+              <path d="M 200 200 L 290 200 L 320 200" fill="none" stroke="#D9421C" stroke-width="2" marker-end="url(#arrow-accent)"/>
+              <text x="256" y="188" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600" fill="#D9421C">ВОЛС 24F</text>
+              <text x="256" y="216" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#3B4554">G.652D · 1310/1490 НМ</text>
+
+              <!-- Node 2: Распределительная муфта / Шкаф -->
+              <g transform="translate(324, 164)">
+                <rect x="0" y="0" width="118" height="96" fill="#EAE7DF" stroke="#131B26" stroke-width="1.5"/>
+                <line x1="0" y1="24" x2="118" y2="24" stroke="#131B26" stroke-width="1"/>
+                <text x="10" y="16" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">ТКШ-02</text>
+                <circle cx="59" cy="54" r="14" fill="#F2F0EA" stroke="#D9421C" stroke-width="1.5"/>
+                <line x1="49" y1="54" x2="69" y2="54" stroke="#D9421C" stroke-width="1"/>
+                <line x1="59" y1="44" x2="59" y2="64" stroke="#D9421C" stroke-width="1"/>
+                <text x="59" y="84" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" fill="#131B26">СПЛИТТЕР / КОММУТАЦИЯ</text>
+              </g>
+
+              <!-- Distribution Branches -->
+              <!-- Top branch: СКС / GPON -->
+              <path d="M 442 184 L 495 184 L 495 96 L 542 96" fill="none" stroke="#131B26" stroke-width="1.2" marker-end="url(#arrow-ink)"/>
+              <!-- Middle branch: Видеонаблюдение -->
+              <path d="M 442 212 L 542 212" fill="none" stroke="#131B26" stroke-width="1.2" marker-end="url(#arrow-ink)"/>
+              <!-- Bottom branch: СКУД и Периметр -->
+              <path d="M 442 240 L 495 240 L 495 330 L 542 330" fill="none" stroke="#131B26" stroke-width="1.2" marker-end="url(#arrow-ink)"/>
+
+              <!-- Node 3A: СКС / GPON -->
+              <g transform="translate(548, 62)">
+                <rect x="0" y="0" width="164" height="68" fill="#F2F0EA" stroke="#131B26" stroke-width="1.2"/>
+                <text x="10" y="20" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">01 // СКС И GPON</text>
+                <text x="10" y="38" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">АБОНЕНТСКИЕ ЛИНИИ</text>
+                <text x="10" y="54" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">CAT.6A · 10 GBPS</text>
+                <circle cx="148" cy="16" r="3" fill="#D9421C"/>
+              </g>
+
+              <!-- Node 3B: Видеонаблюдение -->
+              <g transform="translate(548, 178)">
+                <rect x="0" y="0" width="164" height="68" fill="#F2F0EA" stroke="#131B26" stroke-width="1.2"/>
+                <text x="10" y="20" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">02 // ВИДЕОКОНТРОЛЬ</text>
+                <text x="10" y="38" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">IP-КАМЕРЫ + АРХИВ</text>
+                <text x="10" y="54" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">POE+ · АНАЛИТИКА</text>
+                <circle cx="148" cy="16" r="3" fill="#131B26"/>
+              </g>
+
+              <!-- Node 3C: СКУД и Ограждение -->
+              <g transform="translate(548, 296)">
+                <rect x="0" y="0" width="164" height="68" fill="#F2F0EA" stroke="#131B26" stroke-width="1.2"/>
+                <text x="10" y="20" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">03 // СКУД И ПЕРИМЕТР</text>
+                <text x="10" y="38" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">КОНТРОЛЬ ДОСТУПА</text>
+                <text x="10" y="54" font-family="IBM Plex Mono, monospace" font-size="9" fill="#3B4554">ОГРАЖДЕНИЕ ТЕРРИТОРИЙ</text>
+                <circle cx="148" cy="16" r="3" fill="#131B26"/>
+              </g>
+
+              <!-- Bottom callout / reference datum -->
+              <line x1="56" y1="396" x2="712" y2="396" stroke="#131B26" stroke-opacity="0.3" stroke-width="0.8" stroke-dasharray="6 4"/>
+              <text x="56" y="416" font-family="IBM Plex Mono, monospace" font-size="9" fill="#647080">ПРИМЕЧАНИЕ: ПРОЕКТИРОВАНИЕ, ПОСТАВКА ОБОРУДОВАНИЯ, МОНТАЖ И ПУСКОНАЛАДКА СОБСТВЕННЫМИ БРИГАДАМИ.</text>
+            </svg>
+          </div>
+
+          <!-- GOST-style Drawing Title Block (Штамп) -->
+          <div class="title-block" aria-label="Основная надпись чертежа">
+            <div class="title-block__cell title-block__cell--wide">
+              <span class="title-block__label">ОБЪЕКТ</span>
+              <span class="title-block__val">ООО «ОЛ-Проф» — Слаботочные и&nbsp;инженерные системы</span>
+            </div>
+            <div class="title-block__cell">
+              <span class="title-block__label">ОБОЗНАЧЕНИЕ</span>
+              <span class="title-block__val">ОЛП-2026-01</span>
+            </div>
+            <div class="title-block__cell">
+              <span class="title-block__label">ЛИТЕРА</span>
+              <span class="title-block__val title-block__val--accent">РД</span>
+            </div>
+            <div class="title-block__cell">
+              <span class="title-block__label">СТАДИЯ</span>
+              <span class="title-block__val">ПОД КЛЮЧ</span>
+            </div>
+            <div class="title-block__cell">
+              <span class="title-block__label">РЕГИОН</span>
+              <span class="title-block__val">66 / 96 · РФ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="section-header">
+        <div class="section-header__meta">
+          <span class="section-code">РАЗДЕЛ 01</span>
+          <span class="section-line" aria-hidden="true"></span>
+          <span class="section-coord">СПЕЦИФИКАЦИЯ РАБОТ</span>
+        </div>
+        <div class="section-header__main">
+          <h2 class="section-title" id="services-title">Направления и&nbsp;компетенции</h2>
+          <p class="section-subtitle">Три ключевых контура работ: от&nbsp;магистральной оптики и&nbsp;корпоративных сетей до&nbsp;безопасности периметра и&nbsp;регламентного сервиса.</p>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 01 -->
+        <article class="service-row">
+          <div class="service-row__num">
+            <span class="mono-badge">01 / ИТ</span>
+            <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="6" y="8" width="36" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="6" y="22" width="36" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="12" y1="38" x2="36" y2="38" stroke="#D9421C" stroke-width="1.5"/>
+              <circle cx="13" cy="13" r="1.5" fill="#D9421C"/>
+              <circle cx="13" cy="27" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="service-row__body">
+            <h3 class="service-row__title">Информационные технологии</h3>
+            <ul class="spec-list">
+              <li>Сети передачи данных</li>
+              <li>Волоконно-оптические линии связи (ВОЛС)</li>
+              <li>Структурированные кабельные системы (СКС)</li>
+              <li>Информационная инфраструктура</li>
+            </ul>
+          </div>
+          <div class="service-row__plate">
+            <figure class="photo-plate">
+              <img src="../../assets/img/fiber.jpg" alt="Монтаж волоконно-оптической линии связи" loading="lazy">
+              <figcaption>ФИГ. 1.1 — ВОЛС / СКС</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Service 02 -->
+        <article class="service-row">
+          <div class="service-row__num">
+            <span class="mono-badge">02 / ИС</span>
+            <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="22" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="24" cy="22" r="3" fill="#D9421C"/>
+              <path d="M 8 40 L 16 32 M 40 40 L 32 32" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="24" y1="4" x2="24" y2="10" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="service-row__body">
+            <h3 class="service-row__title">Инженерные системы</h3>
+            <ul class="spec-list">
+              <li>Системы видеонаблюдения</li>
+              <li>Системы контроля и&nbsp;управления доступом (СКУД)</li>
+              <li>Ограждение территорий</li>
+            </ul>
+          </div>
+          <div class="service-row__plate">
+            <figure class="photo-plate">
+              <img src="../../assets/img/cctv.jpg" alt="Установка и настройка системы видеонаблюдения" loading="lazy">
+              <figcaption>ФИГ. 1.2 — ВИДЕО И СКУД</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Service 03 -->
+        <article class="service-row">
+          <div class="service-row__num">
+            <span class="mono-badge">03 / СРВ</span>
+            <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="8" y="10" width="32" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <polyline points="14,26 20,20 26,25 34,16" fill="none" stroke="#D9421C" stroke-width="1.5"/>
+              <line x1="8" y1="32" x2="40" y2="32" stroke="currentColor" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="service-row__body">
+            <h3 class="service-row__title">Сервис</h3>
+            <ul class="spec-list">
+              <li>Поддержка внедрённых решений</li>
+              <li>Сервисное обслуживание</li>
+            </ul>
+          </div>
+          <div class="service-row__plate">
+            <figure class="photo-plate">
+              <img src="../../assets/img/service.jpg" alt="Сервисное обслуживание инженерных систем" loading="lazy">
+              <figcaption>ФИГ. 1.3 — РЕГЛАМЕНТНЫЙ СЕРВИС</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- WORK PROCESS SECTION -->
+    <section class="section process" aria-labelledby="process-title">
+      <div class="section-header">
+        <div class="section-header__meta">
+          <span class="section-code">РАЗДЕЛ 02</span>
+          <span class="section-line" aria-hidden="true"></span>
+          <span class="section-coord">АЛГОРИТМ РЕАЛИЗАЦИИ</span>
+        </div>
+        <div class="section-header__main">
+          <h2 class="section-title" id="process-title">Порядок работы на&nbsp;объекте</h2>
+        </div>
+      </div>
+
+      <ol class="process-track">
+        <li class="process-step">
+          <div class="process-step__head">
+            <span class="process-step__code">ЭТАП 01</span>
+            <span class="process-step__node" aria-hidden="true"></span>
+          </div>
+          <h3 class="process-step__title">Выезд и&nbsp;обследование объекта</h3>
+          <p class="process-step__desc">Приезжаем на&nbsp;площадку, фиксируем исходные условия, трассы и&nbsp;технические ограничения.</p>
+        </li>
+
+        <li class="process-step">
+          <div class="process-step__head">
+            <span class="process-step__code">ЭТАП 02</span>
+            <span class="process-step__node" aria-hidden="true"></span>
+          </div>
+          <h3 class="process-step__title">Проект и&nbsp;смета</h3>
+          <p class="process-step__desc">Подбираем оборудование, готовим схему, спецификацию материалов и&nbsp;прозрачный расчёт стоимости.</p>
+        </li>
+
+        <li class="process-step">
+          <div class="process-step__head">
+            <span class="process-step__code">ЭТАП 03</span>
+            <span class="process-step__node" aria-hidden="true"></span>
+          </div>
+          <h3 class="process-step__title">Монтаж и&nbsp;пусконаладка</h3>
+          <p class="process-step__desc">Выполняем прокладку кабеля, сварку оптики, монтаж узлов и&nbsp;настройку оборудования своими специалистами.</p>
+        </li>
+
+        <li class="process-step">
+          <div class="process-step__head">
+            <span class="process-step__code">ЭТАП 04</span>
+            <span class="process-step__node process-step__node--accent" aria-hidden="true"></span>
+          </div>
+          <h3 class="process-step__title">Сдача и&nbsp;сервис</h3>
+          <p class="process-step__desc">Передаём исполнительную документацию и&nbsp;берём внедрённые системы на&nbsp;сопровождение.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CASES / PROJECTS SECTION -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-header">
+        <div class="section-header__meta">
+          <span class="section-code">РАЗДЕЛ 03</span>
+          <span class="section-line" aria-hidden="true"></span>
+          <span class="section-coord">РЕАЛИЗОВАННЫЕ ПРОЕКТЫ</span>
+        </div>
+        <div class="section-header__main">
+          <h2 class="section-title" id="projects-title">Практика и&nbsp;кейсы</h2>
+          <p class="section-subtitle">Выполненные проекты в&nbsp;Свердловской области и&nbsp;регионах центральной России.</p>
+        </div>
+      </div>
+
+      <div class="cases-layout">
+        <!-- Case 1: ИнтерТелеКом -->
+        <article class="case-card">
+          <div class="case-card__top">
+            <span class="mono-badge">КЕЙС 01 // GPON</span>
+            <span class="case-card__loc">п. Гагарский, Белоярский р-н, Свердловская обл.</span>
+          </div>
+
+          <h3 class="case-card__title">Сеть передачи данных GPON для&nbsp;«ИнтерТелеКом»</h3>
+
+          <p class="case-card__text">
+            Спроектировали и&nbsp;построили сеть передачи данных по&nbsp;технологии GPON для&nbsp;оператора связи. Первые абоненты подключены в&nbsp;декабре 2015&nbsp;года; далее выполнили расширение сети на&nbsp;п.&nbsp;Малые Брусяны и&nbsp;п.&nbsp;Гусево. Продолжаем долгосрочное сотрудничество.
+          </p>
+
+          <!-- Inline SVG route schematic for Case 1 -->
+          <div class="case-schematic">
+            <svg viewBox="0 0 560 130" role="img" aria-label="Схема расширения сети GPON: п. Гагарский — п. Малые Брусяны — п. Гусево">
+              <line x1="20" y1="64" x2="540" y2="64" stroke="#131B26" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 4"/>
+              <path d="M 80 64 L 270 64 L 460 64" fill="none" stroke="#D9421C" stroke-width="2"/>
+              <!-- Point 1 -->
+              <circle cx="80" cy="64" r="6" fill="#D9421C"/>
+              <text x="80" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">п. ГАГАРСКИЙ</text>
+              <text x="80" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#647080">ДЕКАБРЬ 2015 · СТАРТ</text>
+              <!-- Point 2 -->
+              <circle cx="270" cy="64" r="6" fill="#F2F0EA" stroke="#131B26" stroke-width="2"/>
+              <text x="270" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">п. МАЛЫЕ БРУСЯНЫ</text>
+              <text x="270" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#647080">РАСШИРЕНИЕ GPON</text>
+              <!-- Point 3 -->
+              <circle cx="460" cy="64" r="6" fill="#F2F0EA" stroke="#131B26" stroke-width="2"/>
+              <text x="460" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="#131B26">п. ГУСЕВО</text>
+              <text x="460" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#647080">РАЗВИТИЕ СЕТИ</text>
+            </svg>
+          </div>
+
+          <dl class="case-card__facts">
+            <div>
+              <dt>ТЕХНОЛОГИЯ</dt>
+              <dd>GPON / ВОЛС</dd>
+            </div>
+            <div>
+              <dt>ЗАПУСК</dt>
+              <dd>Декабрь 2015</dd>
+            </div>
+            <div>
+              <dt>СТАТУС</dt>
+              <dd>Долгосрочное сотрудничество</dd>
+            </div>
+          </dl>
+        </article>
+
+        <!-- Case 2: Сеть объектов видеонаблюдения -->
+        <article class="case-card">
+          <div class="case-card__top">
+            <span class="mono-badge">КЕЙС 02 // ВИДЕОНАБЛЮДЕНИЕ</span>
+            <span class="case-card__loc">Центральная Россия</span>
+          </div>
+
+          <h3 class="case-card__title">Видеонаблюдение для&nbsp;сети из&nbsp;12&nbsp;объектов</h3>
+
+          <p class="case-card__text">
+            С&nbsp;этого проекта компания начала свою работу. За&nbsp;один год оснастили системами видеонаблюдения 12&nbsp;объектов в&nbsp;центральной России, применив инженерный опыт команды в&nbsp;построении ВОЛС и&nbsp;СКС.
+          </p>
+
+          <div class="case-media">
+            <figure class="photo-plate photo-plate--wide">
+              <img src="../../assets/img/integrated.jpg" alt="Интегрированные инженерные и сетевые системы на объекте" loading="lazy">
+              <figcaption>ПРИЛОЖЕНИЕ Б // ИНТЕГРИРОВАННЫЙ КОНТУР (ВОЛС + СКС + ВИДЕО)</figcaption>
+            </figure>
+          </div>
+
+          <dl class="case-card__facts">
+            <div>
+              <dt>МАСШТАБ</dt>
+              <dd>12 объектов за 1 год</dd>
+            </div>
+            <div>
+              <dt>БАЗА</dt>
+              <dd>ВОЛС и&nbsp;СКС</dd>
+            </div>
+            <div>
+              <dt>ЗНАЧЕНИЕ</dt>
+              <dd>Стартовый проект компании</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT & FOUNDER SECTION -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-header">
+        <div class="section-header__meta">
+          <span class="section-code">РАЗДЕЛ 04</span>
+          <span class="section-line" aria-hidden="true"></span>
+          <span class="section-coord">ДОСЬЕ КОМПАНИИ</span>
+        </div>
+        <div class="section-header__main">
+          <h2 class="section-title" id="about-title">О&nbsp;компании «ОЛ-Проф»</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-portrait">
+          <figure class="photo-plate photo-plate--portrait">
+            <img src="../../assets/img/founder.jpg" alt="Николай Марусан, основатель компании ООО «ОЛ-Проф»" loading="lazy">
+            <figcaption>
+              <strong>Николай Марусан</strong>
+              <span>Основатель компании «ОЛ-Проф»</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="about-body">
+          <p class="about-body__lead">
+            Проектируем и&nbsp;строим слаботочные и&nbsp;инженерные системы под&nbsp;ключ: волоконно-оптические линии связи, структурированные кабельные сети, видеонаблюдение, контроль доступа и&nbsp;ограждение территорий.
+          </p>
+          <p class="about-body__text">
+            Работаем с&nbsp;современным оборудованием, качественными материалами и&nbsp;собственными специалистами. Приедем на&nbsp;объект, оценим задачу и&nbsp;предложим решение в&nbsp;рамках наших компетенций.
+          </p>
+
+          <!-- Factual Metrics Strip (strictly from brief) -->
+          <div class="metrics-strip" role="list" aria-label="Ключевые показатели компании">
+            <div class="metric-cell" role="listitem">
+              <span class="metric-cell__val">2015</span>
+              <span class="metric-cell__label">год подключения первых абонентов GPON</span>
+            </div>
+            <div class="metric-cell" role="listitem">
+              <span class="metric-cell__val">12</span>
+              <span class="metric-cell__label">объектов оснащены видеонаблюдением за&nbsp;год</span>
+            </div>
+            <div class="metric-cell" role="listitem">
+              <span class="metric-cell__val">3</span>
+              <span class="metric-cell__label">ключевых направления инженерных работ</span>
+            </div>
+            <div class="metric-cell" role="listitem">
+              <span class="metric-cell__val">3</span>
+              <span class="metric-cell__label">технологических партнёра-производителя</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS SECTION -->
+    <section class="section partners" id="partners" aria-labelledby="partners-title">
+      <div class="section-header">
+        <div class="section-header__meta">
+          <span class="section-code">РАЗДЕЛ 05</span>
+          <span class="section-line" aria-hidden="true"></span>
+          <span class="section-coord">ТЕХНОЛОГИЧЕСКИЕ ПАРТНЁРЫ</span>
+        </div>
+        <div class="section-header__main">
+          <h2 class="section-title" id="partners-title">Оборудование и&nbsp;партнёры</h2>
+        </div>
+      </div>
+
+      <div class="partners-grid">
+        <article class="partner-cell">
+          <div class="partner-cell__logo">
+            <img src="../../assets/img/partner-macroscop.png" alt="Логотип Macroscop" loading="lazy">
+          </div>
+          <div class="partner-cell__info">
+            <h3 class="partner-cell__name">Macroscop</h3>
+            <p class="partner-cell__role">Программное обеспечение для&nbsp;видеоаналитики и&nbsp;систем видеонаблюдения.</p>
+          </div>
+        </article>
+
+        <article class="partner-cell">
+          <div class="partner-cell__logo">
+            <img src="../../assets/img/partner-rusguard.png" alt="Логотип RusGuard" loading="lazy">
+          </div>
+          <div class="partner-cell__info">
+            <h3 class="partner-cell__name">RusGuard</h3>
+            <p class="partner-cell__role">Оборудование и&nbsp;ПО для&nbsp;систем контроля и&nbsp;управления доступом (СКУД).</p>
+          </div>
+        </article>
+
+        <article class="partner-cell">
+          <div class="partner-cell__logo">
+            <img src="../../assets/img/partner-nag.jpg" alt="Логотип NAG" loading="lazy">
+          </div>
+          <div class="partner-cell__info">
+            <h3 class="partner-cell__name">NAG</h3>
+            <p class="partner-cell__role">Телекоммуникационное и&nbsp;сетевое оборудование для&nbsp;ВОЛС и&nbsp;операторов связи.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTS / FOOTER -->
+  <footer class="site-footer" id="contacts">
+    <div class="footer-grid">
+      <div class="footer-cta">
+        <span class="section-code">РАЗДЕЛ 06 // КОНТАКТЫ</span>
+        <h2 class="footer-cta__title">Готовы обследовать объект и&nbsp;подготовить решение</h2>
+        <p class="footer-cta__desc">
+          Направьте техническое задание или&nbsp;описание задачи на&nbsp;почту — свяжемся и&nbsp;договоримся о&nbsp;выезде специалиста.
+        </p>
+        <div class="footer-cta__actions">
+          <a href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" class="btn btn--primary">
+            <span>Обсудить проект</span>
+            <span class="btn__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-details">
+        <dl class="contact-list">
+          <div class="contact-list__row">
+            <dt>ЭЛЕКТРОННАЯ ПОЧТА</dt>
+            <dd><a href="mailto:ol-prof@mail.ru">ol-prof@mail.ru</a></dd>
+          </div>
+          <div class="contact-list__row">
+            <dt>ТЕЛЕФОН</dt>
+            <!-- TODO: client data -->
+            <dd><a href="tel:+73430000000">+7 (343) 000-00-00</a></dd>
+          </div>
+          <div class="contact-list__row">
+            <dt>РЕГИОН РАБОТЫ</dt>
+            <dd>Екатеринбург и&nbsp;Свердловская область (проекты также в&nbsp;центральной России)</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- Bottom GOST Stamp Bar -->
+    <div class="footer-stamp">
+      <span>© ООО «ОЛ-Проф», 2026</span>
+      <span>СИСТЕМНЫЙ ИНТЕГРАТОР // ЕКАТЕРИНБУРГ</span>
+      <a href="#top" class="footer-stamp__top">НАВЕРХ ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

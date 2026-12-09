@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ОЛ-Проф — Системный интегратор · ВОЛС, СКС, видеонаблюдение</title>
+  <meta name="description" content="ООО «ОЛ-Проф» — проектирование и строительство волоконно-оптических линий связи, СКС, систем видеонаблюдения и СКУД в Екатеринбурге и Свердловской области.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к&nbsp;содержанию</a>
+
+  <!-- Optical scroll bus running along the viewport -->
+  <div class="optical-bus" aria-hidden="true">
+    <div class="optical-bus__track">
+      <div class="optical-bus__pulse" id="bus-pulse"></div>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="ОЛ-Проф — наверх">
+        <span class="brand__pulse" aria-hidden="true"></span>
+        <span class="brand__name">ОЛ-ПРОФ</span>
+        <span class="brand__desc">Системный интегратор</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#about">О&nbsp;компании</a>
+        <a href="#partners">Партнёры</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-cta btn-cta--sm" href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0">
+          Обсудить проект
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Открыть меню"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Мобильная навигация">
+        <a href="#services" class="mobile-nav__link"><span>01</span> Услуги</a>
+        <a href="#process" class="mobile-nav__link"><span>02</span> Процесс</a>
+        <a href="#projects" class="mobile-nav__link"><span>03</span> Проекты</a>
+        <a href="#about" class="mobile-nav__link"><span>04</span> О&nbsp;компании</a>
+        <a href="#partners" class="mobile-nav__link"><span>05</span> Партнёры</a>
+        <a href="#contacts" class="mobile-nav__link"><span>06</span> Контакты</a>
+      </nav>
+      <div class="mobile-nav__footer">
+        <a href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0" class="mobile-nav__contact">ol-prof@mail.ru</a>
+        <!-- TODO: client data -->
+        <a href="tel:+73430000000" class="mobile-nav__contact">+7 (343) 000-00-00</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="Главный экран">
+      <div class="hero__media" aria-hidden="true">
+        <img src="../../assets/img/fiber.jpg" alt="" class="hero__photo duotone-img" loading="eager">
+        <div class="hero__scrim"></div>
+      </div>
+
+      <canvas id="fiber-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__content">
+        <div class="hero__meta-bar">
+          <span class="mono-tag"><span class="node-dot" aria-hidden="true"></span> ЕКАТЕРИНБУРГ И&nbsp;СВЕРДЛОВСКАЯ ОБЛАСТЬ</span>
+          <span class="mono-tag mono-tag--muted">ВОЛС · СКС · СКУД · ВИДЕОНАБЛЮДЕНИЕ</span>
+        </div>
+
+        <div class="hero__grid">
+          <div class="hero__headline-col">
+            <h1 class="hero__title">
+              Инженерные и&nbsp;оптические сети под&nbsp;ключ
+            </h1>
+            <p class="hero__lead">
+              Проектируем и&nbsp;строим волоконно-оптические линии связи, структурированные кабельные сети, системы видеонаблюдения и&nbsp;контроля доступа для&nbsp;операторов связи, предприятий и&nbsp;коттеджных посёлков.
+            </p>
+            <div class="hero__cta-row">
+              <a class="btn-cta" href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0">
+                <span>Обсудить проект</span>
+                <span class="btn-cta__arrow" aria-hidden="true">→</span>
+              </a>
+              <!-- TODO: client data -->
+              <a class="btn-secondary" href="tel:+73430000000">
+                +7 (343) 000-00-00
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero__spec-col" aria-label="Ключевые параметры">
+            <div class="spec-row">
+              <span class="spec-row__key">ФОРМАТ</span>
+              <span class="spec-row__val">B2B · Под&nbsp;ключ</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-row__key">ГЕОГРАФИЯ</span>
+              <span class="spec-row__val">Свердловская обл. и&nbsp;ЦФО</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-row__key">ТЕХНОЛОГИИ</span>
+              <span class="spec-row__val">GPON · ВОЛС · СКС · IP</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-row__key">СВЯЗЬ</span>
+              <span class="spec-row__val"><a href="mailto:ol-prof@mail.ru">ol-prof@mail.ru</a></span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero__metrics" aria-label="Факты о компании">
+          <div class="metric-cell">
+            <span class="metric-cell__num">2015</span>
+            <span class="metric-cell__label">Первые абоненты GPON в&nbsp;Белоярском районе</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__num">12</span>
+            <span class="metric-cell__label">Объектов оснащено видеонаблюдением за&nbsp;год</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__num">03</span>
+            <span class="metric-cell__label">Ключевых направления системной интеграции</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-cell__num">03</span>
+            <span class="metric-cell__label">Технологических партнёра: Macroscop, RusGuard, NAG</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services" data-reveal>
+      <div class="section-grid">
+        <div class="section-aside">
+          <span class="section-index">01 / УСЛУГИ</span>
+          <h2 class="section-title">Три контура инфраструктуры</h2>
+          <p class="section-desc">
+            Берём на&nbsp;себя весь цикл: от&nbsp;обследования объекта и&nbsp;рабочей документации до&nbsp;сварки оптики, пусконаладки и&nbsp;сопровождения.
+          </p>
+        </div>
+
+        <div class="services-list">
+          <article class="service-band" data-reveal>
+            <div class="service-band__header">
+              <span class="service-band__num">01</span>
+              <h3 class="service-band__title">Информационные технологии</h3>
+            </div>
+            <div class="service-band__body">
+              <ul class="service-band__items">
+                <li>Сети передачи данных</li>
+                <li>Волоконно-оптические линии связи (ВОЛС)</li>
+                <li>Структурированные кабельные системы (СКС)</li>
+                <li>Информационная инфраструктура</li>
+              </ul>
+              <div class="service-band__media">
+                <img src="../../assets/img/hero-network.jpg" alt="Сетевое и серверное оборудование" class="duotone-img" loading="lazy">
+              </div>
+            </div>
+          </article>
+
+          <article class="service-band" data-reveal>
+            <div class="service-band__header">
+              <span class="service-band__num">02</span>
+              <h3 class="service-band__title">Инженерные системы</h3>
+            </div>
+            <div class="service-band__body">
+              <ul class="service-band__items">
+                <li>Системы видеонаблюдения</li>
+                <li>Системы контроля и&nbsp;управления доступом (СКУД)</li>
+                <li>Ограждение территорий</li>
+              </ul>
+              <div class="service-band__media">
+                <img src="../../assets/img/cctv.jpg" alt="Монтаж систем видеонаблюдения" class="duotone-img" loading="lazy">
+              </div>
+            </div>
+          </article>
+
+          <article class="service-band" data-reveal>
+            <div class="service-band__header">
+              <span class="service-band__num">03</span>
+              <h3 class="service-band__title">Сервис</h3>
+            </div>
+            <div class="service-band__body">
+              <ul class="service-band__items">
+                <li>Поддержка внедрённых решений</li>
+                <li>Сервисное обслуживание</li>
+              </ul>
+              <div class="service-band__media">
+                <img src="../../assets/img/service.jpg" alt="Сервисное обслуживание инженерных систем" class="duotone-img" loading="lazy">
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process" id="process" data-reveal>
+      <div class="section-header-row">
+        <span class="section-index">02 / ПРОЦЕСС РАБОТЫ</span>
+        <h2 class="section-title section-title--wide">От&nbsp;обследования объекта до&nbsp;сдачи и&nbsp;сервиса</h2>
+      </div>
+
+      <div class="process-line-wrap">
+        <div class="process-fiber" aria-hidden="true">
+          <div class="process-fiber__pulse"></div>
+        </div>
+        <ol class="process-steps">
+          <li class="process-step" data-reveal>
+            <div class="process-step__node" aria-hidden="true"></div>
+            <span class="process-step__num">ЭТАП 01</span>
+            <h3 class="process-step__title">Выезд и&nbsp;обследование объекта</h3>
+            <p class="process-step__text">Приезжаем на&nbsp;площадку, изучаем трассы, узлы и&nbsp;требования к&nbsp;системе.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <div class="process-step__node" aria-hidden="true"></div>
+            <span class="process-step__num">ЭТАП 02</span>
+            <h3 class="process-step__title">Проект и&nbsp;смета</h3>
+            <p class="process-step__text">Подбираем оборудование, формируем техническое решение и&nbsp;прозрачный бюджет.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <div class="process-step__node" aria-hidden="true"></div>
+            <span class="process-step__num">ЭТАП 03</span>
+            <h3 class="process-step__title">Монтаж и&nbsp;пусконаладка</h3>
+            <p class="process-step__text">Выполняем работы собственными специалистами с&nbsp;контролем качества на&nbsp;каждом узле.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <div class="process-step__node" aria-hidden="true"></div>
+            <span class="process-step__num">ЭТАП 04</span>
+            <h3 class="process-step__title">Сдача и&nbsp;сервис</h3>
+            <p class="process-step__text">Передаём готовую систему в&nbsp;эксплуатацию и&nbsp;обеспечиваем дальнейшую поддержку.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CASES / PROJECTS -->
+    <section class="section cases" id="projects" data-reveal>
+      <div class="section-header-row">
+        <span class="section-index">03 / ПРОЕКТЫ</span>
+        <h2 class="section-title section-title--wide">Реализованные объекты</h2>
+      </div>
+
+      <div class="cases-stack">
+        <article class="case-row" data-reveal>
+          <div class="case-row__media">
+            <img src="../../assets/img/fiber.jpg" alt="Волоконно-оптическая сеть GPON для оператора ИнтерТелеКом" class="duotone-img" loading="lazy">
+            <span class="case-row__badge">GPON · С&nbsp;2015 ГОДА</span>
+          </div>
+          <div class="case-row__content">
+            <div class="case-row__meta">
+              <span>ОПЕРАТОР СВЯЗИ</span>
+              <span>СВЕРДЛОВСКАЯ ОБЛ.</span>
+            </div>
+            <h3 class="case-row__title">ИнтерТелеКом</h3>
+            <p class="case-row__location">п.&nbsp;Гагарский, Белоярский район, Свердловская область</p>
+            <p class="case-row__text">
+              Спроектировали и&nbsp;построили сеть передачи данных по&nbsp;технологии GPON. Первые абоненты подключены в&nbsp;декабре 2015&nbsp;года; далее&nbsp;— расширение сети на&nbsp;п.&nbsp;Малые Брусяны и&nbsp;п.&nbsp;Гусево. Долгосрочное сотрудничество.
+            </p>
+          </div>
+        </article>
+
+        <article class="case-row case-row--reverse" data-reveal>
+          <div class="case-row__media">
+            <img src="../../assets/img/integrated.jpg" alt="Комплексная система видеонаблюдения для сети объектов" class="duotone-img" loading="lazy">
+            <span class="case-row__badge">12 ОБЪЕКТОВ ЗА&nbsp;ГОД</span>
+          </div>
+          <div class="case-row__content">
+            <div class="case-row__meta">
+              <span>ВИДЕОНАБЛЮДЕНИЕ</span>
+              <span>ЦЕНТРАЛЬНАЯ РОССИЯ</span>
+            </div>
+            <h3 class="case-row__title">Видеонаблюдение для&nbsp;сети объектов</h3>
+            <p class="case-row__location">Стартовый проект компании</p>
+            <p class="case-row__text">
+              С&nbsp;этого проекта компания начала работу. За&nbsp;год оснастили системами видеонаблюдения 12&nbsp;объектов в&nbsp;центральной России, используя опыт команды в&nbsp;ВОЛС и&nbsp;СКС.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT / FOUNDER -->
+    <section class="section about" id="about" data-reveal>
+      <div class="about-grid">
+        <div class="about-copy">
+          <span class="section-index">04 / О&nbsp;КОМПАНИИ</span>
+          <h2 class="section-title">Инженерный подход без&nbsp;шаблонных решений</h2>
+          <p class="about-lead">
+            Проектируем и&nbsp;строим слаботочные и&nbsp;инженерные системы под&nbsp;ключ: волоконно-оптические линии связи, структурированные кабельные сети, видеонаблюдение, контроль доступа и&nbsp;ограждение территорий.
+          </p>
+          <p class="about-text">
+            Работаем с&nbsp;современным оборудованием, качественными материалами и&nbsp;собственными специалистами. Приедем на&nbsp;объект, оценим задачу и&nbsp;предложим решение в&nbsp;рамках наших компетенций.
+          </p>
+          <div class="about-facts">
+            <div class="about-fact">
+              <span class="about-fact__label">КЛИЕНТЫ</span>
+              <span class="about-fact__val">Операторы связи, предприятия, ТСЖ и&nbsp;коттеджные посёлки, коммерческая недвижимость</span>
+            </div>
+            <div class="about-fact">
+              <span class="about-fact__label">РЕГИОН</span>
+              <span class="about-fact__val">Екатеринбург и&nbsp;Свердловская область, проекты в&nbsp;центральной России</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="founder-card">
+          <div class="founder-card__frame">
+            <img src="../../assets/img/founder.jpg" alt="Николай Марусан, основатель ООО «ОЛ-Проф»" class="duotone-img founder-card__img" loading="lazy">
+          </div>
+          <figcaption class="founder-card__caption">
+            <span class="founder-card__name">Николай Марусан</span>
+            <span class="founder-card__role">Основатель компании ООО&nbsp;«ОЛ-Проф»</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section class="section partners" id="partners" data-reveal>
+      <div class="section-header-row">
+        <span class="section-index">05 / ПАРТНЁРЫ</span>
+        <h2 class="section-title section-title--wide">Проверенные технологические решения</h2>
+      </div>
+
+      <div class="partners-grid">
+        <article class="partner-cell">
+          <div class="partner-cell__plate">
+            <img src="../../assets/img/partner-macroscop.png" alt="Логотип Macroscop" class="partner-cell__logo" loading="lazy">
+          </div>
+          <h3 class="partner-cell__name">Macroscop</h3>
+          <p class="partner-cell__desc">Программное обеспечение для&nbsp;IP-видеоаналитики</p>
+        </article>
+
+        <article class="partner-cell">
+          <div class="partner-cell__plate">
+            <img src="../../assets/img/partner-rusguard.png" alt="Логотип RusGuard" class="partner-cell__logo" loading="lazy">
+          </div>
+          <h3 class="partner-cell__name">RusGuard</h3>
+          <p class="partner-cell__desc">Системы контроля и&nbsp;управления доступом (СКУД)</p>
+        </article>
+
+        <article class="partner-cell">
+          <div class="partner-cell__plate">
+            <img src="../../assets/img/partner-nag.jpg" alt="Логотип NAG" class="partner-cell__logo" loading="lazy">
+          </div>
+          <h3 class="partner-cell__name">NAG</h3>
+          <p class="partner-cell__desc">Сетевое и&nbsp;телекоммуникационное оборудование</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section contacts" id="contacts" data-reveal>
+      <div class="contacts-grid">
+        <div class="contacts-lead">
+          <span class="section-index">06 / КОНТАКТЫ</span>
+          <h2 class="contacts-title">Готовы обсудить задачу на&nbsp;вашем объекте</h2>
+          <p class="contacts-note">
+            Свяжитесь с&nbsp;нами напрямую по&nbsp;почте или&nbsp;телефону — без&nbsp;форм обратной связи и&nbsp;сбора персональных данных.
+          </p>
+        </div>
+
+        <div class="contacts-channels">
+          <a class="channel-row" href="mailto:ol-prof@mail.ru?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0">
+            <span class="channel-row__label">E-MAIL</span>
+            <span class="channel-row__val">ol-prof@mail.ru</span>
+            <span class="channel-row__action" aria-hidden="true">Написать →</span>
+          </a>
+
+          <!-- TODO: client data -->
+          <a class="channel-row" href="tel:+73430000000">
+            <span class="channel-row__label">ТЕЛЕФОН</span>
+            <span class="channel-row__val">+7 (343) 000-00-00</span>
+            <span class="channel-row__action" aria-hidden="true">Позвонить →</span>
+          </a>
+
+          <div class="channel-row channel-row--static">
+            <span class="channel-row__label">РЕГИОН</span>
+            <span class="channel-row__val">Екатеринбург и&nbsp;Свердловская область</span>
+            <span class="channel-row__action">B2B</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-copy">© ООО «ОЛ-Проф», 2026</span>
+      <span class="footer-meta">Системный интегратор · ВОЛС · СКС · СКУД · Видеонаблюдение</span>
+      <a href="#top" class="footer-top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
