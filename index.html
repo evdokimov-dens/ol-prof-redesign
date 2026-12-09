@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ОЛ-Проф — концепции главной страницы</title>
+  <title>ОЛ-Проф — варианты главной страницы</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -20,7 +20,7 @@
       --ink: #121417;
       --muted: #5a6069;
       --line: rgba(18, 20, 23, 0.14);
-      --accent: #d9421c;
+      --accent: #121417;
       --gutter: clamp(16px, 3vw, 48px);
     }
 
@@ -37,59 +37,20 @@
       flex-direction: column;
     }
 
-    .mono {
-      font-family: 'IBM Plex Mono', monospace;
-    }
-
     .header {
       width: 100%;
       padding: 20px var(--gutter);
       border-bottom: 1px solid var(--line);
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 12px 24px;
-      background: var(--bg);
+      gap: 16px;
     }
 
     .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 14px;
-    }
-
-    .brand-name {
       font-size: 1.125rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-    }
-
-    .brand-tag {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-    }
-
-    .header-meta {
-      font-size: 0.8125rem;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      align-items: center;
-    }
-
-    .header-meta a {
-      color: var(--ink);
-      text-decoration: none;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .header-meta a:hover {
-      border-bottom-color: var(--accent);
-      color: var(--accent);
     }
 
     .intro {
@@ -97,23 +58,21 @@
       padding: clamp(32px, 5vw, 64px) var(--gutter);
       border-bottom: 1px solid var(--line);
       display: grid;
-      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-      gap: 24px 48px;
-      align-items: end;
+      gap: 14px;
     }
 
     .intro h1 {
-      font-size: clamp(2rem, 4.4vw, 3.75rem);
-      line-height: 1.04;
+      font-size: clamp(1.85rem, 4vw, 3.25rem);
+      line-height: 1.08;
       letter-spacing: -0.03em;
       font-weight: 700;
     }
 
     .intro p {
       font-size: 1.0625rem;
-      line-height: 1.55;
+      line-height: 1.5;
       color: var(--muted);
-      max-width: 56ch;
+      max-width: 52ch;
     }
 
     .grid {
@@ -124,18 +83,19 @@
     }
 
     .card {
-      padding: clamp(28px, 4vw, 52px) var(--gutter);
+      padding: clamp(28px, 4vw, 56px) var(--gutter);
       border-bottom: 1px solid var(--line);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 28px;
+      gap: 32px;
       text-decoration: none;
       color: inherit;
       transition: background-color 0.18s ease;
+      min-width: 0;
     }
 
-    .card:nth-child(odd) {
+    .card:first-child {
       border-right: 1px solid var(--line);
     }
 
@@ -143,111 +103,45 @@
       background: var(--surface);
     }
 
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .card-num {
-      font-size: 0.8125rem;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-    }
-
-    .card-motion {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 4px 10px;
-      border: 1px solid var(--line);
-      color: var(--ink);
-    }
-
     .card-body {
       display: grid;
-      gap: 14px;
-    }
-
-    .card-title-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
+      min-width: 0;
     }
 
     .card h2 {
-      font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+      font-size: clamp(1.65rem, 2.8vw, 2.4rem);
       font-weight: 700;
       letter-spacing: -0.02em;
     }
 
-    .swatches {
-      display: flex;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-
-    .swatch {
-      width: 22px;
-      height: 22px;
-      border: 1px solid rgba(0, 0, 0, 0.18);
-    }
-
     .card-desc {
       font-size: 1rem;
-      line-height: 1.55;
+      line-height: 1.5;
       color: var(--muted);
-      max-width: 58ch;
-    }
-
-    .card-specs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 20px;
-      font-size: 0.8125rem;
-      color: var(--ink);
     }
 
     .card-cta {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       font-weight: 600;
-      font-size: 0.9375rem;
+      font-size: 1rem;
       color: var(--ink);
-    }
-
-    .card:hover .card-cta {
-      color: var(--accent);
     }
 
     .footer {
       width: 100%;
       padding: 20px var(--gutter);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px 24px;
-      font-size: 0.8125rem;
+      font-size: 0.875rem;
       color: var(--muted);
     }
 
     @media (max-width: 900px) {
-      .intro {
-        grid-template-columns: minmax(0, 1fr);
-      }
       .grid {
         grid-template-columns: minmax(0, 1fr);
       }
-      .card, .card-body {
-        min-width: 0;
-      }
-      .card:nth-child(odd) {
+      .card:first-child {
         border-right: none;
       }
     }
@@ -255,136 +149,34 @@
 </head>
 <body>
   <header class="header">
-    <div class="brand">
-      <span class="brand-name">ОЛ-Проф</span>
-      <span class="brand-tag mono">Системный интегратор · концепции главной</span>
-    </div>
-    <div class="header-meta mono">
-      <span>Без форм и сбора ПДн</span>
-      <a href="https://ol-prof.tilda.ws" target="_blank" rel="noopener">Текущий сайт на Tilda ↗</a>
-    </div>
+    <span class="brand">ОЛ-Проф</span>
   </header>
 
   <section class="intro">
-    <h1>Четыре направления дизайна главной страницы</h1>
-    <p>
-      Все варианты свёрстаны на всю ширину экрана (edge-to-edge), без «коробки» с отступами по бокам и без форм обратной связи — связь только через прямые ссылки на почту и телефон. Выберите концепцию, которая ближе по характеру.
-    </p>
+    <h1>Варианты главной страницы</h1>
+    <p>Посмотрите два варианта и скажите, какой ближе по стилю.</p>
   </section>
 
   <main class="grid">
-    <a class="card" href="variants/v1-blueprint/index.html">
-      <div>
-        <div class="card-top">
-          <span class="card-num mono">01 / V1-BLUEPRINT</span>
-          <span class="card-motion mono">Без анимации</span>
-        </div>
-        <div class="card-body" style="margin-top: 22px;">
-          <div class="card-title-row">
-            <h2>«Чертёж»</h2>
-            <div class="swatches" aria-label="Палитра">
-              <span class="swatch" style="background: #F2F0EA;" title="Бумага #F2F0EA"></span>
-              <span class="swatch" style="background: #131B26;" title="Тушь #131B26"></span>
-              <span class="swatch" style="background: #D9421C;" title="Акцент #D9421C"></span>
-            </div>
-          </div>
-          <p class="card-desc">
-            Светлая эстетика инженерного чертежа: миллиметровая сетка, тонкие технические линии, штамп по ГОСТу, векторные схемы топологии сети и маршрута GPON, один красно-оранжевый акцент.
-          </p>
-          <div class="card-specs mono">
-            <span>Палитра: светлая бумага + тёмная тушь</span>
-            <span>Шрифты: Golos Text + IBM Plex Mono</span>
-          </div>
-        </div>
-      </div>
-      <span class="card-cta">Открыть вариант «Чертёж» →</span>
-    </a>
-
     <a class="card" href="variants/v2-fiber/index.html">
-      <div>
-        <div class="card-top">
-          <span class="card-num mono">02 / V2-FIBER</span>
-          <span class="card-motion mono">Световые импульсы</span>
-        </div>
-        <div class="card-body" style="margin-top: 22px;">
-          <div class="card-title-row">
-            <h2>«Оптоволокно»</h2>
-            <div class="swatches" aria-label="Палитра">
-              <span class="swatch" style="background: #07090C;" title="Фон #07090C"></span>
-              <span class="swatch" style="background: #5CE1E6;" title="Импульс #5CE1E6"></span>
-              <span class="swatch" style="background: #EEF4F8;" title="Текст #EEF4F8"></span>
-            </div>
-          </div>
-          <p class="card-desc">
-            Тёмный графитово-чёрный фон, по оптическим линиям на первом экране бегут холодные бирюзовые и белые импульсы, плавное появление секций и трекер прокрутки.
-          </p>
-          <div class="card-specs mono">
-            <span>Палитра: глубокий чёрный + холодный циан</span>
-            <span>Шрифты: Unbounded + Manrope</span>
-          </div>
-        </div>
+      <div class="card-body">
+        <h2>Вариант 1</h2>
+        <p class="card-desc">Тёмный фон, спокойная анимация.</p>
       </div>
-      <span class="card-cta">Открыть вариант «Оптоволокно» →</span>
+      <span class="card-cta">Открыть →</span>
     </a>
 
     <a class="card" href="variants/v3-industrial/index.html">
-      <div>
-        <div class="card-top">
-          <span class="card-num mono">03 / V3-INDUSTRIAL</span>
-          <span class="card-motion mono">Анимация при скролле</span>
-        </div>
-        <div class="card-body" style="margin-top: 22px;">
-          <div class="card-title-row">
-            <h2>«Индустриальный»</h2>
-            <div class="swatches" aria-label="Палитра">
-              <span class="swatch" style="background: #1E1F21;" title="Графит #1E1F21"></span>
-              <span class="swatch" style="background: #FFD400;" title="Сигнальный жёлтый #FFD400"></span>
-              <span class="swatch" style="background: #F4F4F0;" title="Эмаль #F4F4F0"></span>
-            </div>
-          </div>
-          <p class="card-desc">
-            Контраст графита, светлой эмали и сигнального жёлтого — как кабельная маркировка и спецтехника. Крупные числа, бегущая строка направлений, счётчики фактов при прокрутке.
-          </p>
-          <div class="card-specs mono">
-            <span>Палитра: графит + сигнальный жёлтый</span>
-            <span>Шрифты: Oswald + IBM Plex Sans</span>
-          </div>
-        </div>
+      <div class="card-body">
+        <h2>Вариант 2</h2>
+        <p class="card-desc">Контрастный, с жёлтым акцентом.</p>
       </div>
-      <span class="card-cta">Открыть вариант «Индустриальный» →</span>
-    </a>
-
-    <a class="card" href="variants/v4-editorial/index.html">
-      <div>
-        <div class="card-top">
-          <span class="card-num mono">04 / V4-EDITORIAL</span>
-          <span class="card-motion mono">Без анимации</span>
-        </div>
-        <div class="card-body" style="margin-top: 22px;">
-          <div class="card-title-row">
-            <h2>«Редакционный»</h2>
-            <div class="swatches" aria-label="Палитра">
-              <span class="swatch" style="background: #F7F4EE;" title="Тёплый белый #F7F4EE"></span>
-              <span class="swatch" style="background: #111110;" title="Чёрный #111110"></span>
-              <span class="swatch" style="background: #1638A0;" title="Ультрамарин #1638A0"></span>
-            </div>
-          </div>
-          <p class="card-desc">
-            Журнальная вёрстка на 12-колоночной сетке: тёплая бумага, крупная выразительная антиква в заголовках, глубокий ультрамарин в акцентах, кейсы в формате статей и цитата основателя.
-          </p>
-          <div class="card-specs mono">
-            <span>Палитра: тёплый белый + чёрный + ультрамарин</span>
-            <span>Шрифты: Cormorant Garamond + Golos Text</span>
-          </div>
-        </div>
-      </div>
-      <span class="card-cta">Открыть вариант «Редакционный» →</span>
+      <span class="card-cta">Открыть →</span>
     </a>
   </main>
 
-  <footer class="footer mono">
-    <span>ООО «ОЛ-Проф» · Екатеринбург и Свердловская область</span>
-    <span>Контакт: ol-prof@mail.ru</span>
+  <footer class="footer">
+    ООО «ОЛ-Проф»
   </footer>
 </body>
 </html>
